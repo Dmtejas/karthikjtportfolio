@@ -14,7 +14,7 @@ const Header = () => {
     const navigate = useNavigate()
 
     return (
-        <div className="z-30 fixed w-full flex min-h-20 rounded-3xl justify-end lg:justify-center gap-x-90 px-10 items-center bg-white">
+        <div className="z-30 fixed w-full flex min-h-20 justify-end lg:justify-center gap-x-90 px-10 items-center bg-white">
             <div className="hidden lg:flex gap-x-15 justify-center items-center">
                 <HeaderButton title="Home" path="/" />
                 <HeaderButton title="Projects" path="/projects" />

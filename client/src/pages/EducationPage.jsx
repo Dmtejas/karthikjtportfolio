@@ -2,6 +2,8 @@ import { HiOutlineAcademicCap } from "react-icons/hi2"
 import Footer from "../components/Footer"
 import Header from "../components/Header"
 import EducationCard from "../components/EducationCard"
+import { motion } from "framer-motion"
+
 
 const EducationPage = () => {
     return (
@@ -9,7 +11,19 @@ const EducationPage = () => {
             <div className="pb-20">
                 <Header />
             </div>
-            <div className="min-h-screen lg:max-w-full mx-auto max-w-xs">
+            <motion.div 
+                initial={{
+          y: 120,
+          opacity: 0,
+        }}
+        animate={{
+          y: 0,
+          opacity: 1,
+        }}
+        transition={{
+          duration: 0.6,
+        }}
+            className="min-h-screen lg:max-w-full mx-auto max-w-xs">
                 <div className=" lg:py-20 flex flex-col justify-center items-center gap-y-5">
                     <p className="lg:text-md text-xs text-blue-500 px-4 py-2 rounded-md bg-blue-50">MY EDUCATION</p>
                     <h1 className="text-4xl text-center lg:text-7xl">My Academic Journey</h1>
@@ -19,7 +33,7 @@ const EducationPage = () => {
                 <div className="lg:mx-70 lg:max-w-full mt-10 lg:mt-20 flex flex-col gap-y-10">
                     <EducationCard />
                 </div>
-            </div>
+            </motion.div>
             <div>
                 <Footer />
             </div>
