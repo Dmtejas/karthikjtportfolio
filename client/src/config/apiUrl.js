@@ -1,2 +1,2 @@
-const apiUrl = "http://localhost:8080/api"
+const apiUrl = "https://karthikjtportfolio.vercel.app/api"
 export {apiUrl}

@@ -11,11 +11,13 @@ const contactService = async (formData) => {
 
     if(apiResponse.status != 200) {
         console.log(`Internal Server Error`)
-        return;
+        return false;
     }
     else {
         console.log(`Form sent successfully`)
+        return true;
     }
+
 }
 
 export default contactService;

@@ -31,6 +31,7 @@ const initialFormData = {
 
 const Contacts = () => {
   const [formData, setFormData] = useState(initialFormData);
+  const [success, setSuccess] = useState("")
 
   const handleChange = (e) => {
     setFormData((prevData) => {
@@ -52,8 +53,14 @@ const Contacts = () => {
       return;
     }
     console.log("Valid email");
-    await contactService(formData);
+    const result = await contactService(formData);
+    if(result) {
+      alert('Thanks for the message')
+    } else {
+      alert('Server Error')
+    }
     console.log('Service returned back')
+    
   };
 
   return (
